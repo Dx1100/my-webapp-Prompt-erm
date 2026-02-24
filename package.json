@@ -1,12 +1,16 @@
 {
   "name": "promptvault-ai",
-  "workspaces": ["frontend", "backend"], 
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
   "scripts": {
-    "dev-frontend": "npm run dev --prefix frontend",
-    "dev-backend": "npm run dev --prefix backend",
-    "dev": "concurrently \"npm run dev-frontend\" \"npm run dev-backend\""
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
-  "devDependencies": {
-    "concurrently": "latest"
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "vite": "^5.0.0"
   }
 }
