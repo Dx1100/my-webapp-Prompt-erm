@@ -1,7 +1,7 @@
 {
   "name": "promptvault-ai",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -11,6 +11,15 @@
   "dependencies": {
     "react": "latest",
     "react-dom": "latest",
-    "vite": "latest"
+    "lucide-react": "latest",
+    "framer-motion": "latest",
+    "canvas-confetti": "latest",
+    "node-fetch": "latest",
+    "express": "latest",
+    "dotenv": "latest"
+  },
+  "devDependencies": {
+    "vite": "latest",
+    "@vitejs/plugin-react": "latest"
   }
 }
